@@ -8,7 +8,7 @@ public class Arqueiro extends Personagem {
 
        @Override
        public int calcularDano() {
-        return getNivek()* 3 + precisao *3;
+        return getNivel()* 3 + precisao *3;
        }
        }
 
