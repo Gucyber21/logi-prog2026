@@ -8,7 +8,7 @@ public class Mago extends Personagem {
 
        @Override
        public int calcularDano() {
-        return getNivek()* 2 + poderMagico *4;
+        return getNivel()* 2 + poderMagico *4;
        }
        }
 
