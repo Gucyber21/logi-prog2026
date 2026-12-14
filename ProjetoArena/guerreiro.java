@@ -8,7 +8,7 @@ public class Guerreiro extends Personagem {
 
        @Override
        public int calcularDano() {
-        return getNivek()* 2 + forca *3;
+        return getNivel()* 2 + forca *3;
        }
        }
 
