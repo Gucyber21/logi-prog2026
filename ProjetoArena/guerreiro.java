@@ -1,0 +1,14 @@
+public class Guerreiro extends Personagem {
+    private int forca;
+
+       public Guerreiro(String nome, int nivel, int forca) {
+        super(nome, nivel, 60 + nivel* 10.8);
+        this.forca = forca;
+       }
+
+       @Override
+       public int calcularDano() {
+        return getNivek()* 2 + forca *3;
+       }
+       }
+
